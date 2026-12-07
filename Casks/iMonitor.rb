@@ -1,6 +1,6 @@
 cask "imonitor" do
   version "0.5.28"
-  sha256 "dae814c03c5f3f6171fb3aa8bc751cd657c6db86dac25cf39cc2d150204c4fbf"
+  sha256 "14417d75717e3b8b45ff07d9230f48528419183a0d0292c325f8cb9ed5536b43"
 
   url "https://github.com/aresnasa/iMonitor/releases/download/v#{version}/iMonitor-#{version}.dmg"
   name "iMonitor"
